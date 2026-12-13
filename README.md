@@ -1,9 +1,9 @@
-# SPLTrack: the phone app
+# SPLTrack: the mobile device app
 
 IMSOARING SPLTrack for instructors: the BGA SPL training card,
 the lesson notes from the BGA Instructor Manual, the reference cards and
 patter, and each student's training record, in one HTML file that works on a
-phone with no signal.
+mobile device with no signal.
 
 | File | What it is |
 |---|---|
@@ -11,14 +11,14 @@ phone with no signal.
 | `manifest.json` | Name, icon and colours for *Add to Home Screen*. |
 | `icons/` | The app icons. |
 
-## Putting it on a phone
+## Putting it on a mobile device
 
-- **Simplest:** send `index.html` to the phone, save it, and open it.
+- **Simplest:** send `index.html` to the mobile device, save it, and open it.
 - **With a home-screen icon:** host this repository as a static site (for
   example GitHub Pages), open it in Safari or Chrome and choose *Add to Home
   Screen*. Keep `manifest.json` and `icons/` next to `index.html`.
 
-Records are kept in the phone's browser. Link the phone to your club's server
+Records are kept in the mobile device's browser. Link the mobile device to your club's server
 (Settings → Club sync) so they're shared and backed up.
 
 ## Where it's built
