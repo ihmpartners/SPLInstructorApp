@@ -29,7 +29,7 @@ the club server and the BGA source material are in
 super-admin console is in
 [SPLSuperAdminApp](https://github.com/ihmpartners/SPLSuperAdminApp). To
 publish a new build, run `npm run build` in IMsoaringInstruct with this
-repository checked out beside it.
+repository checked out beside it (as `SPLTrackApp`).
 
 ## Copyright
 
