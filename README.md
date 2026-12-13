@@ -1,8 +1,8 @@
 # SPLTrack: the mobile device app
 
-IMSOARING SPLTrack for instructors: the BGA SPL training card,
+IMSOARING SPLTrack: For students, instructors and coaches the BGA SPL training card,
 the lesson notes from the BGA Instructor Manual, the reference cards and
-patter, and each student's training record, in one HTML file that works on a
+patter, and each pilots's training record, in one file that works on a
 mobile device with no signal.
 
 | File | What it is |
