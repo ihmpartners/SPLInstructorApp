@@ -1,6 +1,6 @@
 {
-    "name": "IMSOARING SPL Training App",
-    "short_name": "IMSOARING SPL",
+    "name": "IMSOARING SPLTrack",
+    "short_name": "SPLTrack",
     "start_url": "index.html",
     "display": "standalone",
     "background_color": "#ffffff",
