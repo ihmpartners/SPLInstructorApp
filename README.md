@@ -1,6 +1,6 @@
-# SPL Instructor App
+# SPLTrack: the phone app
 
-The IMSOARING SPL Training App for instructors: the BGA SPL training card,
+IMSOARING SPLTrack for instructors: the BGA SPL training card,
 the lesson notes from the BGA Instructor Manual, the reference cards and
 patter, and each student's training record, in one HTML file that works on a
 phone with no signal.
